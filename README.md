@@ -1,62 +1,84 @@
-Flask Todo App
+# Flask Todo App
 
-A simple Todo List Web Application built using Flask and SQLite that helps users manage tasks efficiently.
+A full-stack Todo List Web Application built using Flask, SQLite, and REST APIs with user authentication.
 
---------------------------------------------------------------
+---
 
-Features
+## Features
 
-- Add new tasks
-- Edit existing tasks
-- Delete tasks with confirmation popup
-- Mark tasks as completed
-- Due date highlighting
-- Search tasks
-- Task categories
-- Dark mode toggle
-- Task progress tracking
+- 🔐 User Authentication (Signup / Login / Logout)
+- ✅ Per-user tasks — each user sees only their own tasks
+- ➕ Add, Edit, Delete tasks
+- ☑️ Mark tasks as completed
+- 📅 Due date highlighting
+- 🔍 Search tasks
+- 🏷️ Task categories (Study, Work, Personal)
+- 🌙 Dark mode toggle
+- 📊 Task progress tracking
+- 🔗 REST API endpoints
 
+---
 
+## REST API Endpoints
 
-Technologies Used
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/tasks` | Get all tasks for logged-in user |
+| POST | `/api/tasks` | Add a new task |
+| PUT | `/api/tasks/<id>` | Update a task |
+| DELETE | `/api/tasks/<id>` | Delete a task |
+
+---
+
+## Technologies Used
 
 - Python
 - Flask
 - SQLite
-- HTML
-- CSS
+- HTML, CSS
+- Werkzeug (password hashing)
 
+---
 
+## Project Structure
 
-Project Structure
-
+```
 flask-todo-app/
+├── app.py
+├── tasks.db
+├── templates/
+│   ├── index.html
+│   ├── login.html
+│   └── signup.html
+├── static/
+│   └── style.css
+└── README.md
+```
 
-app.py
-templates/
-  index.html
-static/
-  style.css
-README.md
+---
 
+## How to Run the Project
 
+1. Install dependencies
 
-How to Run the Project
-
-1. Install Flask
-
-pip install flask
+```
+pip install flask werkzeug
+```
 
 2. Run the application
 
+```
 python app.py
+```
 
 3. Open the browser and go to
 
+```
 http://127.0.0.1:5000
+```
 
+---
 
-
-Author
+## Author
 
 Asmita Satyappa Akkiwad
